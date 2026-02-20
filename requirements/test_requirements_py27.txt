@@ -20,5 +20,5 @@ tox
 pyparsing>=2.0.2
 suds-jurko
 zeep
-numpy<1.16.99
+numpy<2.4.3
 pandas<0.24.99
